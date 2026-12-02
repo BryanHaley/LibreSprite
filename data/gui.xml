@@ -788,6 +788,7 @@
         <item command="TogglePreview" text="Previe&amp;w" />
         <item command="AlternateToolbar" text="Alternate Toolbar" />
         <item command="FullscreenPreview" text="&amp;Fullscreen Preview" />
+        <item command="IsometricPreview" text="&amp;Isometric Preview" />
         <item command="ToggleFullScreen" text="Toggle Fullscreen"/>
         <item command="Home" text="&amp;Home" />
         <separator />

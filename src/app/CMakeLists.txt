@@ -212,6 +212,7 @@ add_library(app-lib
   commands/cmd_import_sprite_sheet.cpp
   commands/cmd_install_script.cpp
   commands/cmd_invert_mask.cpp
+  commands/cmd_isometric_preview.cpp
   commands/cmd_keyboard_shortcuts.cpp
   commands/cmd_launch.cpp
   commands/cmd_layer_from_background.cpp
@@ -486,6 +487,7 @@ add_library(app-lib
   util/expand_cel_canvas.cpp
   util/filetoks.cpp
   util/freetype_utils.cpp
+  util/isometric.cpp
   util/msk_file.cpp
   util/new_image_from_mask.cpp
   util/pic_file.cpp
